@@ -17,6 +17,7 @@ als Bachelorprojekt im Studiengang Elektro- und Informationstechnik an der HAW H
     - [LED Matrix Ansteuerung](#led-matrix-ansteuerung)
       - [Pin belegung Flachbandkabel:](#pin-belegung-flachbandkabel)
       - [Anschluss an µ-Controller](#anschluss-an-µ-controller)
+      - [verkabelung:](#verkabelung)
   - [lib](#lib)
     - [Game](#game)
     - [SNESpad](#snespad)
@@ -114,6 +115,9 @@ Datenleitungen:
 Globale Signale:
 
 `A0`, `A1`, `A2`, `CS`, `STR`, `CLK`, `EN_R`, `EN_G`
+
+#### verkabelung:  
+[schaltplan](ZZA_flachbandstecker_schaltplan.pdf) für anschlüsse von Flachbandkabel an Mikrocontroller
 
 ---
 ## lib
